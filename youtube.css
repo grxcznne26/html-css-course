@@ -1,0 +1,21 @@
+
+.thumbnail {
+  width: 300px;
+  height: 250px;
+  object-fit: cover;
+  object-position: center;
+}
+
+.video-preview {
+  width: 300px;
+  display: inline-block;
+  margin-left: 10px;
+  align-items: top;
+  vertical-align: top;
+}
+
+.search-box {
+  font-family: 'Lucida Sans';
+  display: block;
+  margin-bottom: 10px;
+}
